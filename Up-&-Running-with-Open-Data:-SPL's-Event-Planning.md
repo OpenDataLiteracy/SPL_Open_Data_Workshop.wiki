@@ -49,7 +49,7 @@ This wiki will provide insight into planning Seattle Public Library's _Up & Runn
             - Supplemental laptops 
 
 4. Dive into Content:   
-   You can find SPL's Lesson Plan Template [HERE](https://drive.google.com/open?id=0BxXzqEias9VoNG5tSmVGS2NfdFU), as well as content brainstorming notes in the planning document [HERE]((https://drive.google.com/open?id=0BxXzqEias9VoRVlmb0tLQ0RXck0).  
+   You can find SPL's Lesson Plan Template [HERE](https://drive.google.com/open?id=0BxXzqEias9VoNG5tSmVGS2NfdFU), as well as content brainstorming notes in the planning document [HERE](https://drive.google.com/open?id=0BxXzqEias9VoRVlmb0tLQ0RXck0).  
   
    * Public Workshop:    
         - Breakout Session 1:   Starting Line (Concepts + Tools)  
