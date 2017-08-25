@@ -1,4 +1,5 @@
-# Open Data Metrics Research
+# Open Data Metrics Research  
+##### Navigate back to [_Preparation & Research_](https://github.com/OpenDataLiteracy/SPL_Open_Data_Workshop/blob/master/Preparation_and_Research.md) page
 
 Understanding outcomes measurement for Open Data initiatives was an important first step in the planning process. Seattle Public Library wanted to know if their work on the _Up and Running with Open Data_ events aided in meeting the goals outlined in Seattle's Open Data Policy.  This guided the creation of the workshop survey.
 
