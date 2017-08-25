@@ -51,22 +51,6 @@ This wiki will provide insight into planning Seattle Public Library's _Up & Runn
 4. Dive into Content:   
    You can find SPL's Lesson Plan Template [HERE](https://drive.google.com/open?id=0BxXzqEias9VoNG5tSmVGS2NfdFU), as well as content brainstorming notes in the planning document [HERE](https://drive.google.com/open?id=0BxXzqEias9VoRVlmb0tLQ0RXck0).  
   
-   * Public Workshop:    
-        - Breakout Session 1:   Starting Line (Concepts + Tools)  
-            - Open Data 101 (Beginner Track)  
-            - Open Data Toolkit (Intermediate Track)  
-        - Breakout Session 2:  Final Lap (Hands-on)  
-            - Using Open Data (Beginner Track)  
-            - Running Analysis (Intermediate Track)
-
-   * Staff Workshop:  
-        - Breakout Session 1:   Starting Line (Concepts + Tools)  
-            - Open Data 101 (Beginner Track)  
-            - Open Data Toolkit (Intermediate Track)  
-        - Breakout Session 2:  Final Lap (Hands-on)  
-            - Open Data Services in Libraries   
-            - Running Analysis
- 
 5. Set Expectations & Provide Tools for Success:   
    * [HERE](https://drive.google.com/open?id=0BxXzqEias9VoN3RDU2tWZGhLbWc) you will be able to find draft emails for confirming session track leaders and speakers.  
  
