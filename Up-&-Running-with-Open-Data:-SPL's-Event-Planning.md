@@ -1,6 +1,6 @@
 # Up & Running with Open Data: SPL's Event Planning    
 
-##### Navigate back to [_Planning Process & Materials](https://github.com/OpenDataLiteracy/SPL_Open_Data_Workshop/blob/master/Planning_Process_%26_Materials.md) page
+##### Navigate back to [_Planning Process & Materials_](https://github.com/OpenDataLiteracy/SPL_Open_Data_Workshop/blob/master/Planning_Process_%26_Materials.md) page
 
 This wiki will provide insight into planning Seattle Public Library's _Up & Running with Open Data_ events. The event logistics outlined below mirror the broad framework outlined in the _Start Here_Open Data Event Planning_ wiki and corresponding linked documents. Go more in depth by looking at SPL's _Up & Running with Open Data_ planning document [HERE](https://drive.google.com/open?id=0BxXzqEias9VoRVlmb0tLQ0RXck0).
 
