@@ -1,4 +1,5 @@
-# Open Data Literacy Research
+# Open Data Literacy Research  
+##### Navigate back to [_Preparation and Research_](https://github.com/OpenDataLiteracy/SPL_Open_Data_Workshop/blob/master/Preparation_and_Research.md) page
 
 Researching other Open Data literacy efforts, allowed us to identify common themes and objectives we could build upon to the two Seattle Public Library Events.  
 
