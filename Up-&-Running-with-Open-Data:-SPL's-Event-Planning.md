@@ -61,3 +61,6 @@ This wiki will provide insight into planning Seattle Public Library's _Up & Runn
    * Engage other Stakeholders (Seattle IT, City of Seattle, Open Data team, Open Data Champions, Washington State Library, etc).  A link to outreach email drafts used by SPL can be found [HERE](https://drive.google.com/open?id=0BxXzqEias9Voa2ZSem1wQzgta2s).
    * Reach out to Community Based Organizations  
 
+7. Survey Development  
+
+
