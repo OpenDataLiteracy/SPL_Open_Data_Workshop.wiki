@@ -1,6 +1,6 @@
 # Public _Up & Running with Open Data_ Event Content
 
-The _Up & Running with Open Data_ event for the public was comprised of two breakout sessions, each with two tracks (or session options). In each of the two breakout sessions there is a _beginner_ track, and and _intermediate_ track. The intermediate track is geared more toward those participants who have had some exposure to Open Data, but would like to go more in depth about how to use it.  You can find Seattle Public Library's content brainstorming ideas in the _Up & Running with Open Data Planning Document_ [HERE](https://drive.google.com/open?id=0BxXzqEias9VoRVlmb0tLQ0RXck0). 
+The _Up & Running with Open Data_ event for the public was comprised of two breakout sessions, each with two tracks (or session options). In each of the two breakout sessions there is a _beginner_ track, and an _intermediate_ track. The intermediate track is geared more toward those participants who have had some exposure to Open Data, but would like to go more in depth about how to use it.  You can find Seattle Public Library's content brainstorming ideas in the _Up & Running with Open Data Planning Document_ [HERE](https://drive.google.com/open?id=0BxXzqEias9VoRVlmb0tLQ0RXck0). 
 
 The breakout session and track structure and descriptions are below:  
  
