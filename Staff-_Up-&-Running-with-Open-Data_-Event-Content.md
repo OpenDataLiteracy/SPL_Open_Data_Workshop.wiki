@@ -1,4 +1,6 @@
-# Regional Library Staff _Up & Running with Open Data_ Event Content
+# Regional Library Staff _Up & Running with Open Data_ Event Content  
+
+##### Navigate back to [_Event Curriculum_ ](https://github.com/OpenDataLiteracy/SPL_Open_Data_Workshop/blob/master/Event_Curriculum.md) page
 
 The _Up & Running with Open Data_ event for regional library staff was also comprised of two breakout sessions, each with two tracks (or session options). In the first breakout session, there is a _beginner_ track and an _intermediate_ track. The intermediate track is geared more toward those participants who have had some exposure to Open Data, but would like to go more in depth about how to use it.  The second breakout session offers an opportunity to learn about how to do analysis with Open Data, or how to incorporate Open Data services in libraries. You can find Seattle Public Library's content brainstorming ideas in the _Up & Running with Open Data Planning Document_ [HERE](https://drive.google.com/open?id=0BxXzqEias9VoRVlmb0tLQ0RXck0). 
 
